@@ -1,5 +1,4 @@
-# Steps to Publish NutritionAI-React-Native-SDK-v2
-
+# Steps to Publish
 
 ## Publish - Steps to publish SDK
 
